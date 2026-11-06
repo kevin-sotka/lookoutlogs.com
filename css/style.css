@@ -142,6 +142,10 @@ p { margin: 0 0 1em; }
 
 /* ------------------------------------------------------------ the route */
 
+.photo { margin: 28px 0 0; }
+.photo img { width: 100%; border: 1px solid var(--rule); }
+.photo figcaption { font-size: 0.92rem; color: var(--ink-soft); padding: 8px 2px 0; }
+
 .route__grid { display: grid; gap: 32px 48px; grid-template-columns: 1fr; margin-top: 28px; align-items: start; }
 @media (min-width: 820px) { .route__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 .route__map { max-width: 420px; width: 100%; }
