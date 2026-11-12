@@ -8,12 +8,12 @@ window.LOOKOUT = {
   trailerLive: false,
   listen: { apple: '', spotify: '', rss: '' },
 
-  // How many stops have aired. Lights the route map and the Logs index. 0 until Nov 23.
+  // How many stops have aired. Lights the route map and the Logs index. 0 until Dec 7.
   aired: 0,
 
   // The route, north to south. `log` is the entry page, published on release day and never before.
   stops: [
-    { n: 1,  name: 'Mount Baker',      lat: 48.777, lon: -121.813, log: 'logs/01-mount-baker.html', date: 'November 23' },
+    { n: 1,  name: 'Mount Baker',      lat: 48.777, lon: -121.813, log: 'logs/01-mount-baker.html', date: 'December 7' },
     { n: 2,  name: 'Glacier Peak',     lat: 48.112, lon: -121.113 },
     { n: 3,  name: 'Mount Rainier',    lat: 46.853, lon: -121.760 },
     { n: 4,  name: 'Mount St. Helens', lat: 46.191, lon: -122.195 },
