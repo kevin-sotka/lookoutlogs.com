@@ -4,9 +4,13 @@ window.LOOKOUT = {
   // While empty, the forms say the line isn't connected yet.
   endpoint: 'https://script.google.com/macros/s/AKfycbxeGbPWP_p8EniHQcz3TFcDIep6f2Rbnd-0Q_gqgXK5F_DlCNbIrAsDHi4ckH9rkmCBCA/exec',
 
-  // Flip to true on Nov 16 when the trailer is live. Switches on the Listen links.
-  trailerLive: false,
-  listen: { apple: '', spotify: '', rss: '' },
+  // True once the trailer is live (it is, as of Nov 16). Switches on the Listen links.
+  trailerLive: true,
+  listen: {
+    apple: 'https://podcasts.apple.com/us/podcast/the-lookout-logs/id6835473708',
+    spotify: 'https://open.spotify.com/show/77rCG0Si7nOSZPJNFklJ8K',
+    rss: 'https://feeds.buzzsprout.com/2665496.rss'
+  },
 
   // How many stops have aired. Lights the route map and the Logs index. 0 until Dec 7.
   aired: 0,
