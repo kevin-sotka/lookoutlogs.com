@@ -12,8 +12,8 @@ window.LOOKOUT = {
     rss: 'https://feeds.buzzsprout.com/2665496.rss'
   },
 
-  // How many stops have aired. Lights the route map and the Logs index. 0 until Dec 7.
-  aired: 0,
+  // How many stops have aired. Lights the route map and the Logs index. 1 as of Dec 7 (Mount Baker).
+  aired: 1,
 
   // The route, north to south. `log` is the entry page, published on release day and never before.
   stops: [
