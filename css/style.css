@@ -140,6 +140,13 @@ p { margin: 0 0 1em; }
 .scan { margin: 0; background: #fff; border: 1px solid var(--rule); padding: 8px; }
 .scan figcaption { font-size: 0.92rem; color: var(--ink-soft); padding: 8px 2px 2px; }
 
+/* ------------------------------------------------------------ video */
+
+.video { margin: 2.4rem 0 2.6rem; }
+.video__frame { position: relative; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--rule); }
+.video__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video figcaption { font-size: 0.92rem; color: var(--ink-soft); padding: 8px 2px 0; }
+
 /* ------------------------------------------------------------ the route */
 
 .photo { margin: 28px 0 0; }
