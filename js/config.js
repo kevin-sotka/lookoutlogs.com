@@ -16,16 +16,17 @@ window.LOOKOUT = {
   aired: 1,
 
   // The route, north to south. `log` is the entry page, published on release day and never before.
+  // `date` is the release day (Sundays from stop 2). Only the next unaired stop shows its date.
   stops: [
     { n: 1,  name: 'Mount Baker',      lat: 48.777, lon: -121.813, log: 'logs/01-mount-baker.html', date: 'December 7' },
-    { n: 2,  name: 'Glacier Peak',     lat: 48.112, lon: -121.113 },
-    { n: 3,  name: 'Mount Rainier',    lat: 46.853, lon: -121.760 },
-    { n: 4,  name: 'Mount St. Helens', lat: 46.191, lon: -122.195 },
-    { n: 5,  name: 'Mount Adams',      lat: 46.202, lon: -121.490 },
-    { n: 6,  name: 'Mount Hood',       lat: 45.373, lon: -121.696 },
-    { n: 7,  name: 'Mount Jefferson',  lat: 44.674, lon: -121.800 },
-    { n: 8,  name: 'The Three Sisters', lat: 44.150, lon: -121.770 },
-    { n: 9,  name: 'Mount Bachelor',   lat: 43.979, lon: -121.688 },
-    { n: 10, name: 'Crater Lake',      lat: 42.945, lon: -122.110 }
+    { n: 2,  name: 'Glacier Peak',     lat: 48.112, lon: -121.113, date: 'December 13' },
+    { n: 3,  name: 'Mount Rainier',    lat: 46.853, lon: -121.760, date: 'December 20' },
+    { n: 4,  name: 'Mount St. Helens', lat: 46.191, lon: -122.195, date: 'December 27' },
+    { n: 5,  name: 'Mount Adams',      lat: 46.202, lon: -121.490, date: 'January 3' },
+    { n: 6,  name: 'Mount Hood',       lat: 45.373, lon: -121.696, date: 'January 10' },
+    { n: 7,  name: 'Mount Jefferson',  lat: 44.674, lon: -121.800, date: 'January 17' },
+    { n: 8,  name: 'The Three Sisters', lat: 44.150, lon: -121.770, date: 'January 24' },
+    { n: 9,  name: 'Mount Bachelor',   lat: 43.979, lon: -121.688, date: 'January 31' },
+    { n: 10, name: 'Crater Lake',      lat: 42.945, lon: -122.110, date: 'February 7' }
   ]
 };
