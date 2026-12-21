@@ -12,15 +12,15 @@ window.LOOKOUT = {
     rss: 'https://feeds.buzzsprout.com/2665496.rss'
   },
 
-  // How many stops have aired. Lights the route map and the Logs index. 1 as of Dec 7 (Mount Baker).
-  aired: 1,
+  // How many stops have aired. Lights the route map and the Logs index. 3 as of Dec 20 (Mount Rainier).
+  aired: 3,
 
   // The route, north to south. `log` is the entry page, published on release day and never before.
   // `date` is the release day (Sundays from stop 2). Only the next unaired stop shows its date.
   stops: [
     { n: 1,  name: 'Mount Baker',      lat: 48.777, lon: -121.813, log: 'logs/01-mount-baker.html', date: 'December 7' },
-    { n: 2,  name: 'Glacier Peak',     lat: 48.112, lon: -121.113, date: 'December 13' },
-    { n: 3,  name: 'Mount Rainier',    lat: 46.853, lon: -121.760, date: 'December 20' },
+    { n: 2,  name: 'Glacier Peak',     lat: 48.112, lon: -121.113, log: 'logs/02-glacier-peak.html', date: 'December 13' },
+    { n: 3,  name: 'Mount Rainier',    lat: 46.853, lon: -121.760, log: 'logs/03-mount-rainier.html', date: 'December 20' },
     { n: 4,  name: 'Mount St. Helens', lat: 46.191, lon: -122.195, date: 'December 27' },
     { n: 5,  name: 'Mount Adams',      lat: 46.202, lon: -121.490, date: 'January 3' },
     { n: 6,  name: 'Mount Hood',       lat: 45.373, lon: -121.696, date: 'January 10' },
